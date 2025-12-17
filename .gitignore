@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# matplotlib等图片输出
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# 视频输出
+*.avi
+*.mov
+*.gif
+
+# 虚拟环境
+env/
+venv/
+ENV/
+VENV/
+.venv/
+.env/
+
+# VSCode/IDE辅助文件
+.vscode/
+.idea/
+*.swp
+
+# OS/其他杂项
+.DS_Store
+Thumbs.db
+
+# 本地配置
+.gitconfig
+# 不包括repo下的.git/config
+
+# 日志和临时文件
+*.log
+*.tmp
+*.bak
+
+# 安装型包
+*.egg
+*.egg-info/
+dist/
+build/
+# pip相关
+pip-log.txt
+pip-delete-this-directory.txt
+
